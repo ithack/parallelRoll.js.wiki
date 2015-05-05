@@ -1,7 +1,7 @@
 无缝滚动方法，用前引入JQuery文件
 
 # html布局：
-``
+`
 <div class="box">
     <span class="prev">
         上一张
@@ -23,9 +23,9 @@
     <span class="next">
 	        下一张
     </span>
-</div>
+</div>`
 # 调用：
-$(document).ready(function() {	 
+`$(document).ready(function() {	 
     $("#roll").parallelRoll({
         boxName: "box",
 	      //最外层盒子类名
@@ -43,4 +43,4 @@ $(document).ready(function() {
 	      //向下
 	      amount: 1 // 滚动数  默认是1
     }); 
-});
+});`
